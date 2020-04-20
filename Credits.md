@@ -2,6 +2,7 @@
 * Kenney Minigolf Kit - https://kenney.nl/assets/minigolf-kit
 * Low Poly Forest Pack - https://devilsworkshop.itch.io/lowpoly-forest-pack
 * Simple Low Poly Nature - https://acornbringer.itch.io/assets-simplistic-low-poly-nature
+* Medieval Props - https://free-game-assets.itch.io/free-medieval-props-3d-low-poly-models
 
 ## UI 
 * Kenney UI Pack - https://www.kenney.nl/assets/ui-pack
