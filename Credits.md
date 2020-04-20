@@ -1,5 +1,6 @@
 ## 3D Models
 * Kenney Minigolf Kit - https://kenney.nl/assets/minigolf-kit
+* Devils Work.shop Low Poly Forest Pack - https://devilsworkshop.itch.io/lowpoly-forest-pack
 
 ## SFX
 
